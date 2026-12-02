@@ -3,7 +3,7 @@
   "slug": "remo-canessa",
   "insiderCik": "0001250311",
   "insiderNameAtSec": "CANESSA REMO",
-  "lastUpdated": "2026-04-27",
+  "lastUpdated": "2026-12-02",
   "transactions": [
     {
       "transactionDate": "2025-03-18",
@@ -648,23 +648,6 @@
       "source": {
         "filingUrl": "https://www.sec.gov/Archives/edgar/data/1713683/000171368323000035/xslF345X03/wf-form4_167908907312850.xml",
         "accessionNumber": "0001713683-23-000035",
-        "formType": "4"
-      }
-    },
-    {
-      "transactionDate": "2022-12-16",
-      "filedDate": "2022-12-19",
-      "code": "S",
-      "acquiredOrDisposed": "D",
-      "securityTitle": "Common Stock",
-      "isDerivative": false,
-      "shares": 6279,
-      "pricePerShareCents": 11414,
-      "postTransactionShares": 302092,
-      "ownershipNature": "D",
-      "source": {
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1713683/000171368322000128/xslF345X03/wf-form4_167149420165507.xml",
-        "accessionNumber": "0001713683-22-000128",
         "formType": "4"
       }
     },
