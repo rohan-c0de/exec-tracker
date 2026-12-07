@@ -3,7 +3,7 @@
   "slug": "nir-zuk",
   "insiderCik": "0001250333",
   "insiderNameAtSec": "ZUK NIR",
-  "lastUpdated": "2026-04-27",
+  "lastUpdated": "2026-12-07",
   "transactions": [
     {
       "transactionDate": "2025-08-01",
@@ -6691,23 +6691,6 @@
       "source": {
         "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000120919121049295/xslF345X03/doc4.xml",
         "accessionNumber": "0001209191-21-049295",
-        "formType": "4"
-      }
-    },
-    {
-      "transactionDate": "2021-07-20",
-      "filedDate": "2021-07-22",
-      "code": "F",
-      "acquiredOrDisposed": "D",
-      "securityTitle": "Common Stock",
-      "isDerivative": false,
-      "shares": 1358,
-      "pricePerShareCents": 40099,
-      "postTransactionShares": 820246,
-      "ownershipNature": "D",
-      "source": {
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000120919121047805/xslF345X03/doc4.xml",
-        "accessionNumber": "0001209191-21-047805",
         "formType": "4"
       }
     },
