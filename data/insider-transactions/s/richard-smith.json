@@ -3,7 +3,7 @@
   "slug": "richard-smith",
   "insiderCik": "0001866450",
   "insiderNameAtSec": "Richard Smith, Jr. (override)",
-  "lastUpdated": "2026-04-28",
+  "lastUpdated": "2026-12-09",
   "transactions": [
     {
       "transactionDate": "2025-09-09",
@@ -2059,23 +2059,6 @@
       "source": {
         "filingUrl": "https://www.sec.gov/Archives/edgar/data/1583708/000186645023000017/xslF345X05/wf-form4_169421160866279.xml",
         "accessionNumber": "0001866450-23-000017",
-        "formType": "4"
-      }
-    },
-    {
-      "transactionDate": "2023-09-06",
-      "filedDate": "2023-09-07",
-      "code": "S",
-      "acquiredOrDisposed": "D",
-      "securityTitle": "Class A Common Stock",
-      "isDerivative": false,
-      "shares": 15621,
-      "pricePerShareCents": 1757,
-      "postTransactionShares": 513072,
-      "ownershipNature": "D",
-      "source": {
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1583708/000186645023000016/xslF345X05/wf-form4_169412836558077.xml",
-        "accessionNumber": "0001866450-23-000016",
         "formType": "4"
       }
     },
