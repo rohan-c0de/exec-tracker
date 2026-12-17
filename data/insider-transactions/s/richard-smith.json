@@ -3,7 +3,7 @@
   "slug": "richard-smith",
   "insiderCik": "0001866450",
   "insiderNameAtSec": "Richard Smith, Jr. (override)",
-  "lastUpdated": "2026-04-28",
+  "lastUpdated": "2026-12-17",
   "transactions": [
     {
       "transactionDate": "2025-09-09",
@@ -580,91 +580,6 @@
       "source": {
         "filingUrl": "https://www.sec.gov/Archives/edgar/data/1583708/000158370824000140/xslF345X05/wk-form4_1735350861.xml",
         "accessionNumber": "0001583708-24-000140",
-        "formType": "4"
-      }
-    },
-    {
-      "transactionDate": "2024-12-10",
-      "filedDate": "2024-12-12",
-      "code": "C",
-      "acquiredOrDisposed": "A",
-      "securityTitle": "Class A Common Stock",
-      "isDerivative": false,
-      "shares": 14584,
-      "pricePerShareCents": 974,
-      "postTransactionShares": 572629,
-      "ownershipNature": "D",
-      "source": {
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1583708/000158370824000136/xslF345X05/wk-form4_1734045369.xml",
-        "accessionNumber": "0001583708-24-000136",
-        "formType": "4"
-      }
-    },
-    {
-      "transactionDate": "2024-12-10",
-      "filedDate": "2024-12-12",
-      "code": "S",
-      "acquiredOrDisposed": "D",
-      "securityTitle": "Class A Common Stock",
-      "isDerivative": false,
-      "shares": 41170,
-      "pricePerShareCents": 2398,
-      "postTransactionShares": 531459,
-      "ownershipNature": "D",
-      "source": {
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1583708/000158370824000136/xslF345X05/wk-form4_1734045369.xml",
-        "accessionNumber": "0001583708-24-000136",
-        "formType": "4"
-      }
-    },
-    {
-      "transactionDate": "2024-12-10",
-      "filedDate": "2024-12-12",
-      "code": "M",
-      "acquiredOrDisposed": "D",
-      "securityTitle": "Stock Option (right to buy)",
-      "isDerivative": true,
-      "shares": 14584,
-      "pricePerShareCents": 0,
-      "postTransactionShares": 43750,
-      "ownershipNature": "D",
-      "source": {
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1583708/000158370824000136/xslF345X05/wk-form4_1734045369.xml",
-        "accessionNumber": "0001583708-24-000136",
-        "formType": "4"
-      }
-    },
-    {
-      "transactionDate": "2024-12-10",
-      "filedDate": "2024-12-12",
-      "code": "M",
-      "acquiredOrDisposed": "A",
-      "securityTitle": "Class B Common Stock",
-      "isDerivative": true,
-      "shares": 14584,
-      "pricePerShareCents": 0,
-      "postTransactionShares": 14584,
-      "ownershipNature": "D",
-      "source": {
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1583708/000158370824000136/xslF345X05/wk-form4_1734045369.xml",
-        "accessionNumber": "0001583708-24-000136",
-        "formType": "4"
-      }
-    },
-    {
-      "transactionDate": "2024-12-10",
-      "filedDate": "2024-12-12",
-      "code": "C",
-      "acquiredOrDisposed": "D",
-      "securityTitle": "Class B Common Stock",
-      "isDerivative": true,
-      "shares": 14584,
-      "pricePerShareCents": 0,
-      "postTransactionShares": 0,
-      "ownershipNature": "D",
-      "source": {
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1583708/000158370824000136/xslF345X05/wk-form4_1734045369.xml",
-        "accessionNumber": "0001583708-24-000136",
         "formType": "4"
       }
     },
