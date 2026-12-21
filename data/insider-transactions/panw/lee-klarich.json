@@ -3,8 +3,725 @@
   "slug": "lee-klarich",
   "insiderCik": "0001682260",
   "insiderNameAtSec": "Klarich Lee",
-  "lastUpdated": "2026-04-27",
+  "lastUpdated": "2026-12-21",
   "transactions": [
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 875,
+      "pricePerShareCents": 42163,
+      "postTransactionShares": 335015,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 761,
+      "pricePerShareCents": 42274,
+      "postTransactionShares": 334254,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 531,
+      "pricePerShareCents": 42377,
+      "postTransactionShares": 333723,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 447,
+      "pricePerShareCents": 42461,
+      "postTransactionShares": 333276,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 229,
+      "pricePerShareCents": 42594,
+      "postTransactionShares": 333047,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 789,
+      "pricePerShareCents": 42791,
+      "postTransactionShares": 332258,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 1072,
+      "pricePerShareCents": 42889,
+      "postTransactionShares": 331186,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 1276,
+      "pricePerShareCents": 42989,
+      "postTransactionShares": 329910,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 1833,
+      "pricePerShareCents": 43093,
+      "postTransactionShares": 328077,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 978,
+      "pricePerShareCents": 43192,
+      "postTransactionShares": 327099,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 606,
+      "pricePerShareCents": 43323,
+      "postTransactionShares": 326493,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 964,
+      "pricePerShareCents": 43443,
+      "postTransactionShares": 325529,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 1033,
+      "pricePerShareCents": 43529,
+      "postTransactionShares": 324496,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 338,
+      "pricePerShareCents": 43621,
+      "postTransactionShares": 324158,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 1029,
+      "pricePerShareCents": 43750,
+      "postTransactionShares": 323129,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 3099,
+      "pricePerShareCents": 43851,
+      "postTransactionShares": 320030,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 2723,
+      "pricePerShareCents": 43950,
+      "postTransactionShares": 317307,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 8104,
+      "pricePerShareCents": 44043,
+      "postTransactionShares": 309203,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 4073,
+      "pricePerShareCents": 44142,
+      "postTransactionShares": 305130,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 3027,
+      "pricePerShareCents": 44239,
+      "postTransactionShares": 302103,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 3924,
+      "pricePerShareCents": 44342,
+      "postTransactionShares": 298179,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 3469,
+      "pricePerShareCents": 44462,
+      "postTransactionShares": 294710,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 3827,
+      "pricePerShareCents": 44549,
+      "postTransactionShares": 290883,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 1442,
+      "pricePerShareCents": 44644,
+      "postTransactionShares": 289441,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 748,
+      "pricePerShareCents": 44724,
+      "postTransactionShares": 288693,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057221/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-057221",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-12-10",
+      "filedDate": "2026-12-14",
+      "code": "G",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 50000,
+      "pricePerShareCents": 0,
+      "postTransactionShares": 505070,
+      "ownershipNature": "I",
+      "ownershipExplanation": "See Footnote",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226056716/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-056716",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-11-01",
+      "filedDate": "2026-11-03",
+      "code": "A",
+      "acquiredOrDisposed": "A",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 198152,
+      "pricePerShareCents": 0,
+      "postTransactionShares": 434135,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226049852/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-049852",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-11-01",
+      "filedDate": "2026-11-03",
+      "code": "F",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 98245,
+      "pricePerShareCents": 36587,
+      "postTransactionShares": 335890,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226049852/xslF345X06/ownership.xml",
+        "accessionNumber": "0001493152-26-049852",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-10-08",
+      "filedDate": "2026-10-09",
+      "code": "G",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 60000,
+      "pricePerShareCents": 0,
+      "postTransactionShares": 555070,
+      "ownershipNature": "I",
+      "ownershipExplanation": "See footnote",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000168226026000008/xslF345X06/ownership.xml",
+        "accessionNumber": "0001682260-26-000008",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-09-30",
+      "filedDate": "2026-10-01",
+      "code": "G",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 25000,
+      "pricePerShareCents": 0,
+      "postTransactionShares": 615070,
+      "ownershipNature": "I",
+      "ownershipExplanation": "See footnote",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000168226026000006/xslF345X06/ownership.xml",
+        "accessionNumber": "0001682260-26-000006",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-05-22",
+      "filedDate": "2026-05-27",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 543,
+      "pricePerShareCents": 25003,
+      "postTransactionShares": 298344,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526241981/xslF345X06/ownership.xml",
+        "accessionNumber": "0001193125-26-241981",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-05-22",
+      "filedDate": "2026-05-27",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 519,
+      "pricePerShareCents": 25120,
+      "postTransactionShares": 297825,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526241981/xslF345X06/ownership.xml",
+        "accessionNumber": "0001193125-26-241981",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-05-22",
+      "filedDate": "2026-05-27",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 582,
+      "pricePerShareCents": 25194,
+      "postTransactionShares": 297243,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526241981/xslF345X06/ownership.xml",
+        "accessionNumber": "0001193125-26-241981",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-05-22",
+      "filedDate": "2026-05-27",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 320,
+      "pricePerShareCents": 25325,
+      "postTransactionShares": 296923,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526241981/xslF345X06/ownership.xml",
+        "accessionNumber": "0001193125-26-241981",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-05-22",
+      "filedDate": "2026-05-27",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 4205,
+      "pricePerShareCents": 25485,
+      "postTransactionShares": 292718,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526241981/xslF345X06/ownership.xml",
+        "accessionNumber": "0001193125-26-241981",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-05-22",
+      "filedDate": "2026-05-27",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 4694,
+      "pricePerShareCents": 25558,
+      "postTransactionShares": 288024,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526241981/xslF345X06/ownership.xml",
+        "accessionNumber": "0001193125-26-241981",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-05-22",
+      "filedDate": "2026-05-27",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 2875,
+      "pricePerShareCents": 25660,
+      "postTransactionShares": 285149,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526241981/xslF345X06/ownership.xml",
+        "accessionNumber": "0001193125-26-241981",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-05-22",
+      "filedDate": "2026-05-27",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 2897,
+      "pricePerShareCents": 25763,
+      "postTransactionShares": 282252,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526241981/xslF345X06/ownership.xml",
+        "accessionNumber": "0001193125-26-241981",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-05-22",
+      "filedDate": "2026-05-27",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 10414,
+      "pricePerShareCents": 25870,
+      "postTransactionShares": 271838,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526241981/xslF345X06/ownership.xml",
+        "accessionNumber": "0001193125-26-241981",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-05-22",
+      "filedDate": "2026-05-27",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 18067,
+      "pricePerShareCents": 25962,
+      "postTransactionShares": 253771,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526241981/xslF345X06/ownership.xml",
+        "accessionNumber": "0001193125-26-241981",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-05-22",
+      "filedDate": "2026-05-27",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 16865,
+      "pricePerShareCents": 26062,
+      "postTransactionShares": 236906,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526241981/xslF345X06/ownership.xml",
+        "accessionNumber": "0001193125-26-241981",
+        "formType": "4"
+      }
+    },
+    {
+      "transactionDate": "2026-05-22",
+      "filedDate": "2026-05-27",
+      "code": "S",
+      "acquiredOrDisposed": "D",
+      "securityTitle": "Common Stock",
+      "isDerivative": false,
+      "shares": 923,
+      "pricePerShareCents": 26125,
+      "postTransactionShares": 235983,
+      "ownershipNature": "D",
+      "source": {
+        "filingUrl": "https://www.sec.gov/Archives/edgar/data/1327567/000119312526241981/xslF345X06/ownership.xml",
+        "accessionNumber": "0001193125-26-241981",
+        "formType": "4"
+      }
+    },
     {
       "transactionDate": "2026-02-12",
       "filedDate": "2026-02-17",
