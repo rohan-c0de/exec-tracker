@@ -3,7 +3,7 @@
   "slug": "luca-maestri",
   "insiderCik": "0001513362",
   "insiderNameAtSec": "Maestri Luca",
-  "lastUpdated": "2026-04-28",
+  "lastUpdated": "2026-12-22",
   "transactions": [
     {
       "transactionDate": "2024-10-04",
@@ -2467,57 +2467,6 @@
       "source": {
         "filingUrl": "https://www.sec.gov/Archives/edgar/data/320193/000162828017002692/xslF345X03/wf-form4_148978992085921.xml",
         "accessionNumber": "0001628280-17-002692",
-        "formType": "4"
-      }
-    },
-    {
-      "transactionDate": "2017-03-04",
-      "filedDate": "2017-03-07",
-      "code": "M",
-      "acquiredOrDisposed": "A",
-      "securityTitle": "Common Stock",
-      "isDerivative": false,
-      "shares": 33328,
-      "pricePerShareCents": null,
-      "postTransactionShares": 33985,
-      "ownershipNature": "D",
-      "source": {
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/320193/000162828017002321/xslF345X03/wf-form4_148892944611903.xml",
-        "accessionNumber": "0001628280-17-002321",
-        "formType": "4"
-      }
-    },
-    {
-      "transactionDate": "2017-03-04",
-      "filedDate": "2017-03-07",
-      "code": "F",
-      "acquiredOrDisposed": "D",
-      "securityTitle": "Common Stock",
-      "isDerivative": false,
-      "shares": 15431,
-      "pricePerShareCents": 13978,
-      "postTransactionShares": 18554,
-      "ownershipNature": "D",
-      "source": {
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/320193/000162828017002321/xslF345X03/wf-form4_148892944611903.xml",
-        "accessionNumber": "0001628280-17-002321",
-        "formType": "4"
-      }
-    },
-    {
-      "transactionDate": "2017-03-04",
-      "filedDate": "2017-03-07",
-      "code": "M",
-      "acquiredOrDisposed": "D",
-      "securityTitle": "Restricted Stock Unit",
-      "isDerivative": true,
-      "shares": 33328,
-      "pricePerShareCents": null,
-      "postTransactionShares": 0,
-      "ownershipNature": "D",
-      "source": {
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/320193/000162828017002321/xslF345X03/wf-form4_148892944611903.xml",
-        "accessionNumber": "0001628280-17-002321",
         "formType": "4"
       }
     },
