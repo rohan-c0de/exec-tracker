@@ -3,7 +3,7 @@
   "slug": "luca-maestri",
   "insiderCik": "0001513362",
   "insiderNameAtSec": "Maestri Luca",
-  "lastUpdated": "2026-04-28",
+  "lastUpdated": "2026-12-24",
   "transactions": [
     {
       "transactionDate": "2024-10-04",
@@ -19,57 +19,6 @@
       "source": {
         "filingUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000114/xslF345X05/wk-form4_1728426607.xml",
         "accessionNumber": "0000320193-24-000114",
-        "formType": "4"
-      }
-    },
-    {
-      "transactionDate": "2024-10-01",
-      "filedDate": "2024-10-03",
-      "code": "M",
-      "acquiredOrDisposed": "A",
-      "securityTitle": "Common Stock",
-      "isDerivative": false,
-      "shares": 127282,
-      "pricePerShareCents": null,
-      "postTransactionShares": 235070,
-      "ownershipNature": "D",
-      "source": {
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000111/xslF345X05/wk-form4_1727994644.xml",
-        "accessionNumber": "0000320193-24-000111",
-        "formType": "4"
-      }
-    },
-    {
-      "transactionDate": "2024-10-01",
-      "filedDate": "2024-10-03",
-      "code": "F",
-      "acquiredOrDisposed": "D",
-      "securityTitle": "Common Stock",
-      "isDerivative": false,
-      "shares": 67977,
-      "pricePerShareCents": 22621,
-      "postTransactionShares": 167093,
-      "ownershipNature": "D",
-      "source": {
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000111/xslF345X05/wk-form4_1727994644.xml",
-        "accessionNumber": "0000320193-24-000111",
-        "formType": "4"
-      }
-    },
-    {
-      "transactionDate": "2024-10-01",
-      "filedDate": "2024-10-03",
-      "code": "M",
-      "acquiredOrDisposed": "D",
-      "securityTitle": "Restricted Stock Unit",
-      "isDerivative": true,
-      "shares": 127282,
-      "pricePerShareCents": null,
-      "postTransactionShares": 0,
-      "ownershipNature": "D",
-      "source": {
-        "filingUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000111/xslF345X05/wk-form4_1727994644.xml",
-        "accessionNumber": "0000320193-24-000111",
         "formType": "4"
       }
     },
